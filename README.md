@@ -6,8 +6,9 @@
 
 Friday 4 December 2026 on one page, for the make.fun bounty "Sum up 4 December's world news in one image".
 Three lead stories (Kyiv's day of mourning, the chip-stock crash from Seoul to Wall Street, the US jobs report),
-twelve drawn story cards with a sourced one-line note each, a UTC timeline, a numbered locator map and 27
-one-line briefs: 42 stories from six continents. Every card carries a status pill (CONFIRMED, OFFICIAL,
+twelve drawn story cards, each with a figure badge and a sourced one-line note, a UTC timeline, a numbered
+locator map and 21 one-line briefs: 36 stories from six continents. The figures in the numbers strip carry the
+number of the story they come from. Every card carries a status pill (CONFIRMED, OFFICIAL,
 REPORTED, CLAIM, explained in the legend) and its source; a date check names the 3 December news left out
 and says how stories that straddle the date line (Kim's return, the Sarov blast, the Papua toll) are dated.
 

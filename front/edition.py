@@ -11,12 +11,12 @@ DATE = "Friday 4 December 2026"
 DECK = "Kyiv mourns its dead as a chip-stock crash runs from Seoul to Wall Street"
 
 NUMBERS = [
-    ("4.0%", "US jobless rate"),
-    ("13", "killed, mourned in Kyiv"),
-    ("−6,000", "US jobs in November"),
-    ("6.00%", "India repo rate, +0.5 pt"),
-    ("62", "dead in Papua unrest"),
-    ("41°C", "western Sydney peak"),
+    ("13", "killed, mourned in Kyiv", 1),
+    ("−5.01%", "Kospi close, Seoul", 2),
+    ("−6,000", "US jobs in November", 3),
+    ("6.00%", "India repo rate, +0.5 pt", 4),
+    ("62", "dead in Papua unrest", 6),
+    ("41°C", "western Sydney peak", 11),
 ]
 
 TIMELINE = [
@@ -34,7 +34,7 @@ LEADS = [
     dict(n=2, kicker="MARKETS · TECH", head="Chip stocks crash: Nvidia −7.8%, Kospi −5.01%",
          dek="Trigger: a WSJ report that OpenAI's sales stalled near $50bn a year, ~20% under plan.",
          why="Chip makers fell worldwide.",
-         src="Korea Exchange · WSJ · Reuters", pill="CONFIRMED", tag="SEOUL · TOKYO · NEW YORK", art="rout", at=(127.0, 37.5)),
+         src="Korea Exchange · WSJ · Reuters", pill="CONFIRMED", tag="CHIP ROUT", art="rout", at=(127.0, 37.5)),
     dict(n=3, kicker="UNITED STATES · JOBS", head="US payrolls shrink by 6,000 in November",
          dek="Economists expected about +86,000; the jobless rate dipped to 4.0%.",
          why="The Fed meets next week.",
@@ -43,35 +43,35 @@ LEADS = [
 
 CARDS = [
     dict(n=4, kicker="INDIA · ECONOMY", head="India hikes key rate half a point to 6%",
-         dek="2nd hike in a row; inflation over 6%.", src="RBI · Business Standard", pill="OFFICIAL", art="bank", at=(72.9, 19.1)),
+         dek="2nd hike in a row; inflation over 6%.", src="RBI · Business Standard", pill="OFFICIAL", badge="6.00%", art="bank", at=(72.9, 19.1)),
     dict(n=5, kicker="IRAN · HORMUZ", head="Guards say 3 tankers hit sea mines",
-         dek="Iran's claim; no ship named, unverified.", src="IRGC via Reuters", pill="CLAIM", art="tanker", at=(56.3, 26.6)),
+         dek="Iran's claim; no ship named, unverified.", src="IRGC via Reuters", pill="CLAIM", badge="3 TANKERS", art="tanker", at=(56.3, 26.6)),
     dict(n=6, kicker="INDONESIA · PAPUA", head="Police: week of unrest killed 62",
-         dek="Toll since 1 Dec, given on Friday.", src="Police · AP", pill="OFFICIAL", art="papua", at=(138.9, -4.1)),
+         dek="Toll since 1 Dec, given on Friday.", src="Police · AP", pill="OFFICIAL", badge="62 DEAD", art="papua", at=(138.9, -4.1)),
     dict(n=7, kicker="TUNISIA · MIGRATION", head="Migrant boat sinks off Tunisia: 23 dead",
-         dek="Off Mahdia, the prosecutor says.", src="Prosecutor · AFP", pill="CONFIRMED", art="boat", at=(11.1, 35.5)),
+         dek="Off Mahdia, the prosecutor says.", src="Prosecutor · AFP", pill="CONFIRMED", badge="23 DEAD", art="boat", at=(11.1, 35.5)),
     dict(n=8, kicker="N. KOREA · CHINA", head="Kim back in Pyongyang from China",
-         dek="Arrived Fri morning local time: KCNA.", src="KCNA · Reuters", pill="OFFICIAL", art="train", at=(125.8, 39.0)),
+         dek="Arrived Fri morning local time: KCNA.", src="KCNA · Reuters", pill="OFFICIAL", badge="DAWN RETURN", art="train", at=(125.8, 39.0)),
     dict(n=9, kicker="USA · JUSTICE", head="John Bolton sentenced to 6 months",
-         dek="Classified notes case; $2.25m fine.", src="CNN · NPR", pill="CONFIRMED", art="cell", at=(-76.9, 39.0)),
+         dek="Classified notes case; $2.25m fine.", src="CNN · NPR", pill="CONFIRMED", badge="6 MONTHS", art="cell", at=(-76.9, 39.0)),
     dict(n=10, kicker="ITALY · LABOUR", head="24-hour general strike halts trains",
-         dek="Grassroots unions; ends 21:00 Fri.", src="Transport ministry", pill="CONFIRMED", art="strike", at=(12.5, 41.9)),
+         dek="Grassroots unions; ends 21:00 Fri.", src="Transport ministry", pill="CONFIRMED", badge="24 HOURS", art="strike", at=(12.5, 41.9)),
     dict(n=11, kicker="AUSTRALIA · HEAT", head="Western Sydney tops 41°C",
-         dek="Fire bans; first big heatwave: BoM.", src="BoM · Guardian", pill="CONFIRMED", art="heat", at=(150.7, -33.8)),
+         dek="Fire bans; first big heatwave: BoM.", src="BoM · Guardian", pill="CONFIRMED", badge="41°C", art="heat", at=(150.7, -33.8)),
     dict(n=12, kicker="S. KOREA · COURTS", head="Appeal cuts Yoon drone term to 23 yrs",
-         dek="Seoul High Court; it was 30 years.", src="Yonhap · Reuters", pill="OFFICIAL", art="gavel", at=(127.0, 36.0)),
+         dek="Seoul High Court; it was 30 years.", src="Yonhap · Reuters", pill="OFFICIAL", badge="30 → 23 YRS", art="gavel", at=(127.0, 36.0)),
     dict(n=13, kicker="RUSSIA · SAROV", head="Sarov plant blast killed 5",
-         dek="Thursday-night blast, reported Friday.", src="AP · Reuters", pill="REPORTED", art="blast", at=(43.3, 54.9)),
+         dek="Thursday-night blast, reported Friday.", src="AP · Reuters", pill="REPORTED", badge="5 DEAD", art="blast", at=(43.3, 54.9)),
     dict(n=14, kicker="SOUTH AMERICA · TRADE", head="Milei takes the Mercosur chair",
-         dek="Montevideo summit; Lula warns.", src="Reuters · MercoPress", pill="CONFIRMED", art="summit", at=(-56.2, -34.9)),
+         dek="Montevideo summit; Lula warns.", src="Reuters · MercoPress", pill="CONFIRMED", badge="NEW CHAIR", art="summit", at=(-56.2, -34.9)),
     dict(n=15, kicker="LEBANON · BEIRUT", head="Beirut: army arrests 13 protesters",
-         dek="Hezbollah supporters blocked roads.", src="Lebanese army · AFP", pill="CONFIRMED", art="crowd", at=(35.5, 33.9)),
+         dek="Hezbollah supporters blocked roads.", src="Lebanese army · AFP", pill="CONFIRMED", badge="13 HELD", art="crowd", at=(35.5, 33.9)),
 ]
 
 ALSO = [
+    ("GULF", "US F-16 lost; pilot rescued", "WaPo"),
     ("PHILIPPINES", "VP Duterte testifies", "Inquirer"),
     ("CHESS", "Sindarov leads 5½–3½", "FIDE"),
-    ("FAITH", "Hanukkah begins", "Hebcal"),
     ("CANADA", "Jobs +23,900", "StatCan"),
     ("OECD", "Growth view up to 3.2%", "OECD"),
     ("PARIS", "40 nations vs shadow fleet", "Reuters"),
@@ -80,13 +80,11 @@ ALSO = [
     ("GAZA", "Girl, 3, killed by fire", "Reported"),
     ("DR CONGO", "Army: drones killed 12", "Claim"),
     ("MADAGASCAR", "Warrant for Rajoelina", "Reuters"),
-    ("UGANDA", "Requiem for Chameleone", "Monitor"),
     ("GAMBIA", "Vote eve for Barrow", "AFP"),
     ("COLOMBIA", "3 held over Cali bombs", "Reuters"),
     ("TAIWAN", "TSMC: $100bn more in US", "Reuters"),
     ("SPACE", "Falcon 9 lifts CHORUS", "SpaceX"),
     ("SYRIA", "Israel kills 6 gunmen", "IDF"),
-    ("CRICKET", "Italy beat Nepal", "ICC"),
 ]
 
 # Where each numbered story happened (1-33), for the breadth index under the map.
@@ -109,14 +107,10 @@ ALSO_MORE = [
     ("S. AFRICA", "Storm alerts, 8 provinces", "SAWS"),
     ("USA", "Hasan execution stands", "Reuters"),
     ("FRANCE", "Repatriates 6 remains", "AP"),
-    ("AUSTRALIA", "Woolworths hack: 14m", "AAP"),
     ("KAZAKHSTAN", "Rate held at 15.75%", "NBK"),
-    ("SWISS", "OSCE talks end in Lugano", "OSCE"),
     ("CUBA", "Leaflets over Havana", "AP"),
-    ("MOZAMBIQUE", "Debt-relief talks", "Reuters"),
-    ("SOMALIA", "Cholera stays high", "WHO"),
 ]
 
 DATE_CHECK = ("Not 4 December, so left out: Kyiv Oasis mall strike (3 Dec) · González lands in Caracas (3 Dec) "
               "· Huang's Senate hearing (3 Dec) · England flu figures (3 Dec).")
-DATED = "Dated by first report: Kim reached Pyongyang Fri morning local time · Sarov blast Thu night, reported Fri · Papua toll since 1 Dec, updated Fri."
+DATED = "Dated by first report: Kim reached Pyongyang at dawn Fri local time (≈21:00 UTC Thu) · Sarov blast Thu night, reported Fri · Papua toll since 1 Dec, given Fri."

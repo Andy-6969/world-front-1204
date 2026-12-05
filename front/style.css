@@ -84,3 +84,36 @@ body { background: #f7f1e3; color: #14213d; font-family: "Segoe UI", Arial, sans
 .card .num { top: 2px; }
 .check { margin-top: 5px; }
 .legend { padding-top: 3px; }
+
+/* v17: taller pictures with a figure badge, story refs on numbers, sourced briefs */
+.nums { height: 52px; }
+.nums .n b { font-size: 24px; line-height: 26px; }
+.nums .n sup { font-size: 11px; color: #c8102e; font-family: "Segoe UI", Arial, sans-serif; font-weight: 800; margin-left: 2px; vertical-align: 9px; }
+.nums .lab { padding: 7px 10px; }
+.leads { height: 214px; }
+.lead .art { height: 78px; }
+.lead h2 { font-size: 21.5px; line-height: 23px; }
+.lead p { font-size: 13px; line-height: 15.5px; }
+.card { height: 136px; }
+.card .art { height: 54px; position: relative; }
+.card .badge { position: absolute; right: 0; top: 0; background: #14213d; color: #fff; font-size: 11.5px; font-weight: 800; padding: 2px 7px; letter-spacing: 0.3px; }
+.card .num { top: 4px; }
+.bottom { height: 140px; }
+.map svg { margin-top: 1px; }
+.also.cols3 .row { font-size: 13px; line-height: 16.2px; }
+.also .row s { font-size: 9.5px; color: #9fb0cf; margin-left: auto; padding-left: 4px; }
+.check { margin-top: 5px; }
+.mast { height: 112px; }
+.nums { height: 56px; }
+.nums .n { padding-top: 3px; }
+.leads { height: 222px; }
+.lead .art { height: 74px; }
+.card { height: 128px; }
+.card .art { height: 48px; }
+.bottom { height: 132px; }
+.also { padding: 4px 10px; }
+.also .cols { margin-top: 3px; }
+.also.cols3 .row { font-size: 12.8px; line-height: 14.6px; }
+.map { overflow: hidden; }
+.map svg { height: 98px; }
+.map .note { display: none; }

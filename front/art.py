@@ -35,13 +35,14 @@ def mourning():
 
 
 def rout():
-    # three falling market lines: Kospi, Nikkei, Nasdaq
+    # three falling market lines, each panel with its market and the day's figure
     body = ""
-    for i, label in enumerate(("SEOUL", "TOKYO", "NEW YORK")):
-        x0 = 22 + i * 59
-        body += f'<rect x="{x0}" y="8" width="55" height="46" rx="3" fill="#1d2b4f"/>'
-        body += f'<text x="{x0 + 4}" y="17" font-size="6.5" font-family="Segoe UI" font-weight="700" fill="#cfd8ea">{label}</text>'
-        body += (f'<polyline points="{x0 + 4},26 {x0 + 13},24 {x0 + 20},29 {x0 + 28},27 {x0 + 37},35 {x0 + 44},41 {x0 + 51},49" '
+    for i, (place, fig) in enumerate((("SEOUL", "KOSPI −5.01%"), ("TOKYO", "CHIPS DOWN"), ("NEW YORK", "NVIDIA −7.8%"))):
+        x0 = 19 + i * 42
+        body += f'<rect x="{x0}" y="6" width="40" height="50" rx="3" fill="#1d2b4f"/>'
+        body += f'<text x="{x0 + 4}" y="14" font-size="5.6" font-family="Segoe UI" font-weight="700" fill="#cfd8ea">{place}</text>'
+        body += f'<text x="{x0 + 3}" y="22" font-size="5.9" font-family="Segoe UI" font-weight="800" fill="#ff8a80">{fig}</text>'
+        body += (f'<polyline points="{x0 + 4},28 {x0 + 11},27 {x0 + 17},31 {x0 + 23},30 {x0 + 30},37 {x0 + 32},43 {x0 + 37},50" '
                  f'fill="none" stroke="#ff6b6b" stroke-width="2.4" stroke-linejoin="round"/>')
     return _svg(body, "#0f1a33")
 
@@ -52,7 +53,8 @@ def payrolls():
     for i, h in enumerate((20, 14, 17, 9, 11, 6, 8, 4)):
         body += f'<rect x="{24 + i * 18}" y="{36 - h}" width="12" height="{h}" fill="{GREEN}"/>'
     body += f'<rect x="168" y="36" width="12" height="8" fill="{RED}"/>'
-    body += f'<text x="150" y="44" font-size="7" text-anchor="end" font-family="Segoe UI" font-weight="700" fill="{RED}">NOV →</text>'
+    body += f'<text x="162" y="47" font-size="7.5" text-anchor="end" font-family="Segoe UI" font-weight="800" fill="{RED}">NOV −6,000</text>'
+    body += f'<text x="24" y="47" font-size="6.5" font-family="Segoe UI" font-weight="700" fill="#14213d">forecast +86,000</text>'
     return _svg(body, "#e8f1ea")
 
 

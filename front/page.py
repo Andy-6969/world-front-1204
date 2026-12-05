@@ -20,7 +20,7 @@ def lead(s):
 
 
 def card(s):
-    return (f'<div class="card"><div class="art">{art.DRAW[s["art"]]()}</div><div class="num">{s["n"]}</div>'
+    return (f'<div class="card"><div class="art">{art.DRAW[s["art"]]()}<span class="badge">{escape(s["badge"])}</span></div><div class="num">{s["n"]}</div>'
             f'<div class="body"><div class="kick2">{escape(s["kicker"])}</div>'
             f'<h3 class="serif">{escape(s["head"])}</h3><p>{escape(s["dek"])}</p></div>'
             f'<div class="foot"><span>{escape(s["src"])}</span><span class="pill {s["pill"]}">{s["pill"]}</span></div></div>')
@@ -79,7 +79,7 @@ def page():
     total = len(stories) + len(briefs())
     pins = [(s["n"], s["at"], s["n"] <= len(ed.LEADS)) for s in stories]
     date = ed.DATE.replace("2026", '<span class="yr">2026</span>')
-    nums = "".join(f'<div class="n"><b class="serif">{escape(v)}</b><span>{escape(t)}</span></div>' for v, t in ed.NUMBERS)
+    nums = "".join(f'<div class="n"><b class="serif">{escape(v)}<sup>{r}</sup></b><span>{escape(t)}</span></div>' for v, t, r in ed.NUMBERS)
     tl = "".join(f'<span><span class="t">{t}</span> {escape(x)}</span>' for t, x in ed.TIMELINE)
     css = (ROOT / "front" / "style.css").read_text(encoding="utf-8")
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>{css}</style></head><body>
