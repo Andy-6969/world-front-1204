@@ -19,14 +19,14 @@ body { background: #f7f1e3; color: #14213d; font-family: "Segoe UI", Arial, sans
 .nums .n { flex: 1; padding: 4px 10px; border-left: 1px solid #ddd; }
 .nums .n b { display: block; font-size: 25px; line-height: 27px; }
 .nums .n span { font-size: 12.5px; color: #333; font-weight: 600; }
-.tl { height: 26px; background: #0e6e6e; color: #fff; font-size: 14px; font-weight: 700; display: flex; align-items: center; padding: 0 14px; gap: 14px; }
+.tl { height: 24px; background: #0e6e6e; color: #fff; font-size: 14px; font-weight: 700; display: flex; align-items: center; padding: 0 14px; gap: 14px; }
 .tl .t { color: #ffd166; }
 .tl .h { color: #bfe9e9; letter-spacing: 1px; }
 
 /* card grid */
-.leads { display: flex; gap: 8px; padding: 7px 10px 0; height: 236px; }
+.leads { display: flex; gap: 8px; padding: 6px 10px 0; height: 228px; }
 .lead { flex: 1; min-width: 0; background: #fff; border: 1px solid #d8cfbd; position: relative; display: flex; flex-direction: column; }
-.lead .art { height: 80px; flex: none; position: relative; overflow: hidden; }
+.lead .art { height: 70px; flex: none; position: relative; overflow: hidden; }
 .lead .art svg, .card .art svg { width: 100%; height: 100%; display: block; }
 .lead .tag { position: absolute; right: 0; top: 0; background: #c8102e; color: #fff; font-size: 12.5px; font-weight: 800; padding: 3px 8px; }
 .lead .body { padding: 5px 10px 0; flex: 1; }
@@ -45,18 +45,19 @@ body { background: #f7f1e3; color: #14213d; font-family: "Segoe UI", Arial, sans
        font-size: 13px; font-weight: 800; text-align: center; line-height: 24px; border: 1.5px solid #fff; }
 
 .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px 6px; padding: 6px 10px 0; }
-.card { background: #fff; border: 1px solid #d8cfbd; position: relative; height: 104px; display: flex; flex-direction: column; }
-.card .art { height: 42px; flex: none; overflow: hidden; }
+.card { background: #fff; border: 1px solid #d8cfbd; position: relative; height: 110px; display: flex; flex-direction: column; }
+.card .art { height: 26px; flex: none; overflow: hidden; }
 .card .num { width: 21px; height: 21px; line-height: 21px; font-size: 11.5px; top: 4px; left: 4px; }
 .card .body { padding: 3px 7px 0; flex: 1; }
 .card .kick2 { font-size: 11px; }
-.card h3 { font-size: 18px; line-height: 19px; font-weight: 700; }
-.card .foot { padding: 0 7px 4px; position: absolute; right: 0; bottom: 0; }
+.card h3 { font-size: 15.5px; line-height: 17px; font-weight: 700; }
+.card p { font-size: 12px; line-height: 14px; color: #333; margin-top: 1px; }
+.card .foot { padding: 0 7px 4px; font-size: 10.5px; }
 .card .pill { font-size: 10px; padding: 0 5px; }
 
 /* bottom: map + also list */
-.bottom { display: flex; gap: 8px; padding: 6px 10px 0; height: 238px; }
-.map { width: 270px; background: #fff; border: 1px solid #d8cfbd; padding: 4px 6px; }
+.bottom { display: flex; gap: 8px; padding: 6px 10px 0; height: 190px; }
+.map { width: 236px; background: #fff; border: 1px solid #d8cfbd; padding: 4px 6px; }
 .map h4, .also h4 { font-size: 12px; font-weight: 800; letter-spacing: 1px; color: #14213d; }
 .map svg { width: 100%; display: block; margin-top: 3px; }
 .map .note { font-size: 9.5px; color: #555; margin-top: 2px; }
@@ -72,3 +73,14 @@ body { background: #f7f1e3; color: #14213d; font-family: "Segoe UI", Arial, sans
 .check { margin: 6px 10px 0; background: #fff3f0; border: 1px solid #e3a9a0; font-size: 13px; line-height: 16px; padding: 3px 8px; color: #5b1a12; }
 .check b { color: #c8102e; }
 .legend { padding: 3px 12px 0; font-size: 10px; color: #444; display: flex; gap: 10px; align-items: center; }
+.map .index { font-size: 12px; line-height: 14.5px; color: #14213d; margin-top: 3px; }
+.map .index .h { font-size: 10.5px; font-weight: 800; color: #c8102e; letter-spacing: 0.6px; margin-top: 2px; }
+.map .index b { font-weight: 800; }
+.also.cols3 .cols { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 12px; }
+.also { min-width: 0; }
+.also.cols3 .row { font-size: 12.5px; line-height: 17px; }
+.check { font-size: 11.5px; line-height: 14px; }
+.legend .sep { margin-left: auto; color: #666; }
+.card .num { top: 2px; }
+.check { margin-top: 5px; }
+.legend { padding-top: 3px; }

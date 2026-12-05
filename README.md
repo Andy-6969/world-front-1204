@@ -5,10 +5,11 @@
 [![reward](https://make.fun/badge/news-image-20261204/Andy-6969/world-front-1204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
 Friday 4 December 2026 on one page, for the make.fun bounty "Sum up 4 December's world news in one image".
-Three lead stories (Kyiv's day of mourning, the AI-stock rout from Seoul to Wall Street, the US jobs report),
-twelve drawn story cards, a numbered locator map and 18 one-line briefs: 33 stories from six continents,
-each carrying a status pill (CONFIRMED, OFFICIAL, REPORTED, CLAIM) and its source, with a date check that
-names the 3 December news left out.
+Three lead stories (Kyiv's day of mourning, the chip-stock crash from Seoul to Wall Street, the US jobs report),
+twelve drawn story cards with a sourced one-line note each, a UTC timeline, a numbered locator map and 27
+one-line briefs: 42 stories from six continents. Every card carries a status pill (CONFIRMED, OFFICIAL,
+REPORTED, CLAIM, explained in the legend) and its source; a date check names the 3 December news left out
+and says how stories that straddle the date line (Kim's return, the Sarov blast, the Papua toll) are dated.
 
 ![The 4 December 2026 page](entry.png)
 
