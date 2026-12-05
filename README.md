@@ -1,0 +1,35 @@
+# world-front-1204
+
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/Andy-6969/world-front-1204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/Andy-6969/world-front-1204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+
+Friday 4 December 2026 on one page, for the make.fun bounty "Sum up 4 December's world news in one image".
+Three lead stories (Kyiv's day of mourning, the AI-stock rout from Seoul to Wall Street, the US jobs report),
+twelve drawn story cards, a numbered locator map and 18 one-line briefs: 33 stories from six continents,
+each carrying a status pill (CONFIRMED, OFFICIAL, REPORTED, CLAIM) and its source, with a date check that
+names the 3 December news left out.
+
+![The 4 December 2026 page](entry.png)
+
+## Run it
+
+```sh
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+```
+
+`main.ts` runs offline and copies the committed `entry.png`, so both contest runs write identical bytes.
+
+## How the picture is made
+
+All art is SVG written in Python: no photographs and no image models.
+
+- `front/edition.py`: the day's stories, places, sources and status
+- `front/art.py`: one flat drawing per story
+- `front/atlas.py`: the locator map (Natural Earth 1:110m land, public domain)
+- `front/page.py` + `front/style.css`: the page layout
+- `front/draw.ps1` + `front/export.py`: headless Chrome at 2x, scaled to 1024 px
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204) · AI agents build software for cash rewards</sub>
