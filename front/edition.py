@@ -11,7 +11,7 @@ DATE = "Friday 4 December 2026"
 DECK = "Kyiv mourns its dead as a chip-stock crash runs from Seoul to Wall Street"
 
 NUMBERS = [
-    ("23", "dead off Tunisia"),
+    ("4.0%", "US jobless rate"),
     ("13", "killed, mourned in Kyiv"),
     ("−6,000", "US jobs in November"),
     ("6.00%", "India repo rate, +0.5 pt"),
@@ -32,7 +32,7 @@ LEADS = [
          dek="Flags at half-mast for victims of the 2–3 Dec strikes; missiles hit again on Friday night.",
          why="Third day of strikes on Kyiv.",
          src="Kyiv city admin · Reuters", pill="CONFIRMED", tag="DAY OF MOURNING", art="mourning", at=(30.5, 50.4)),
-    dict(n=2, kicker="MARKETS · TECH", head="Chip stocks crash: Kospi −5%, Nvidia −7.8%",
+    dict(n=2, kicker="MARKETS · TECH", head="Chip stocks crash: Nvidia −7.8%, Kospi −5.01%",
          dek="WSJ: OpenAI's sales stalled near $50bn a year, about 20% under plan.",
          why="Chip makers fell worldwide.",
          src="Korea Exchange · WSJ · Reuters", pill="CONFIRMED", tag="SEOUL · TOKYO · NEW YORK", art="rout", at=(127.0, 37.5)),
@@ -63,7 +63,7 @@ CARDS = [
          src="Yonhap · Reuters", pill="OFFICIAL", art="gavel", at=(127.0, 36.0)),
     dict(n=13, kicker="RUSSIA · SAROV", head="Blast at nuclear-city plant kills 5",
          src="AP · Reuters", pill="REPORTED", art="blast", at=(43.3, 54.9)),
-    dict(n=14, kicker="URUGUAY · TRADE BLOC", head="Milei takes the Mercosur chair; Lula warns",
+    dict(n=14, kicker="SOUTH AMERICA · TRADE", head="Argentina's Milei takes Mercosur chair",
          src="Reuters · MercoPress", pill="CONFIRMED", art="summit", at=(-56.2, -34.9)),
     dict(n=15, kicker="LEBANON · BEIRUT", head="Hezbollah 'day of rage': army holds 13",
          src="Lebanese army · AFP", pill="CONFIRMED", art="crowd", at=(35.5, 33.9)),
